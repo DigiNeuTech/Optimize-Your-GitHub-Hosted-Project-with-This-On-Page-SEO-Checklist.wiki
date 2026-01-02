@@ -29,7 +29,7 @@ Keep it:
 
 * Keyword-friendly
 
-Example: On-Page SEO Checklist (https://digineutech.com/on-page-seo-checklist/) for Better Rankings
+Example: [On-Page SEO Checklist](https://digineutech.com/on-page-seo-checklist/) for Better Rankings
 
 ## 3. Craft a Compelling Meta Description
 
@@ -74,7 +74,7 @@ This improves accessibility and SEO.
 ## 7. Use Internal and External Links
 
 Linking improves SEO and user experience.
-You can internally link to your detailed On-Page SEO Checklist guide on (https://digineutech.com/) for readers who want a deeper breakdown.
+You can internally link to your detailed On-Page SEO Checklist guide on [DigiNeuTech](https://digineutech.com/) for readers who want a deeper breakdown.
 
 External links to trusted sources also build credibility.
 
