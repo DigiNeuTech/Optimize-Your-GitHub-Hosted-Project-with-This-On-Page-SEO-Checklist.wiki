@@ -51,11 +51,11 @@ This improves readability and helps search engines understand your content struc
 Google prefers content that helps users.
 Use:
 
-## Short sentences
+* Short sentences
 
-## Simple words
+* Simple words
 
-## Friendly tone
+* Friendly tone
 
 Imagine explaining the topic to a high school student- that’s the right level.
 
